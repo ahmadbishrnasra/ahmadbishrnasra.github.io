@@ -1,0 +1,94 @@
+# Ahmad Bishr Nasra
+
+> Ahmad Bishr Nasra is a final-year MD candidate at Damascus University and a medical researcher with a primary clinical interest in oncology and methodological expertise in clinical epidemiology and biostatistics. His academic portfolio comprises 52 scholarly outputs, including 25 journal articles and 27 conference abstracts. He has performed statistical analyses for more than 60 medical research projects and is a co-founder of the Damascus University Journal Club, contributing to research education, mentorship and collaborative scientific initiatives.
+
+Faculty of Medicine, Damascus University, Syria. MD expected 2027. Research focus: oncology, clinical epidemiology, biostatistics and quantitative clinical research.
+
+Portfolio: 52 scholarly outputs; 60+ medical research projects analysed; 70+ peer-review reports across 26 journals; 35+ original research manuscripts in development or review. Journal article total includes accepted work. Conference abstracts are not full articles.
+
+## Canonical pages
+
+- [Home](https://ahmadbishrnasra.github.io/): Professional profile.
+- [About](https://ahmadbishrnasra.github.io/about/): Biography, educational journey and clinical training.
+- [Research and publications](https://ahmadbishrnasra.github.io/research/): Complete bibliography with DOI links and individual status.
+- [Teaching and leadership](https://ahmadbishrnasra.github.io/education/): Journal Club, mentorship and workshops.
+- [Conferences and awards](https://ahmadbishrnasra.github.io/conferences/): Scientific meetings and collaborative recognition.
+- [Academic news](https://ahmadbishrnasra.github.io/news/): Dated academic events and photo archive.
+- [Media and Bio](https://ahmadbishrnasra.github.io/media/): Short and extended professional biography.
+- [Curriculum vitae](https://ahmadbishrnasra.github.io/Ahmad_Bishr_Nasra_CV.pdf): Public CV.
+- [Research initiatives](https://ahmadbishrnasra.github.io/projects/): Dedicated project summaries.
+- [Contact](https://ahmadbishrnasra.github.io/contact/): Academic collaboration.
+- [RSS](https://ahmadbishrnasra.github.io/feed.xml): Academic updates.
+
+## Major initiatives
+
+- [Damascus University Journal Club](https://ahmadbishrnasra.github.io/projects/journal-club/): Co-founded in April 2026 at the Faculty of Medicine, Damascus University. The student-led initiative promotes critical appraisal, evidence-based medicine and access to research education.
+- [Research Education & Mentorship](https://ahmadbishrnasra.github.io/projects/research-education/): Since December 2024, Ahmad Bishr Nasra has provided voluntary methodological, statistical and scientific-writing guidance for early-career researchers.
+- [National Multicentre Surgical Outcomes Cohort](https://ahmadbishrnasra.github.io/projects/surgical-outcomes/): A prospective cohort initiated across eight public hospitals in Damascus, Aleppo and Latakia enrolled 405 patients.
+- [Oncology Research](https://ahmadbishrnasra.github.io/projects/oncology/): Oncology is Ahmad Bishr Nasra’s primary clinical interest and intended future specialty. His research spans cancer prevention, early detection, risk perception, barriers to care and patient- and family-centred outcomes.
+- [Statistical Consulting](https://ahmadbishrnasra.github.io/projects/statistical-consulting/): Since May 2026, Ahmad Bishr Nasra has undertaken independent, paid, project-based statistical consulting in medical research.
+
+## Academic identifiers
+
+- [ORCID](https://orcid.org/0009-0002-8243-9385)
+- [Google Scholar](https://scholar.google.com/citations?user=wnWyQ7wAAAAJ&hl=en)
+- [ResearchGate](https://www.researchgate.net/profile/Ahmad-Bishr-Nasra)
+- [GitHub](https://github.com/ahmadbishrnasra)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60080540800)
+- [Frontiers Loop](https://loop.frontiersin.org/people/3497063/overview)
+- [ScienceLeadR](https://scienceleadr.com/membres/ahmad-bishr-nasra/public-profile/)
+
+## Journal articles and conference abstracts
+
+- [Supravalvular aortic stenosis with aneurysmal dilation and infective vegetations of the aortic arch in a pediatric patient with Williams syndrome: a case report and review of the literature](https://doi.org/10.1186/s13256-026-05868-5): Journal of Medical Case Reports, 2026. Published journal article.
+- [Incidental giant mesenteric lipoma: a case report](https://doi.org/10.1016/j.radcr.2025.10.022): Radiology Case Reports, 2026. Published journal article.
+- [Extensive cervico-vaginal ischemic injury reaching the bladder base following obstructed labor in a macrosomic pregnancy: a case report](https://doi.org/10.1097/RC9.0000000000000062): International Journal of Surgery Case Reports, 2026. Published journal article.
+- [Quality of life and patient satisfaction among individuals with cutaneous leishmaniasis in Syria: a cross-sectional study](https://doi.org/10.1186/s40249-025-01409-2): Infectious Diseases of Poverty, 2026. Published journal article.
+- [Euthanasia in Syria: an examination of medical student attitudes and predictors in a conflict zone](https://doi.org/10.1186/s12910-026-01402-w): BMC Medical Ethics, 2026. Published journal article.
+- [Solid pseudopapillary neoplasm of the pancreatic head in an 18-year-old presenting with chronic intermittent abdominal pain: a case report](https://doi.org/10.1159/000551633): Case Reports in Oncology, 2026. Published journal article.
+- [Recurrent hepatic hydatid disease presenting with biliptysis and suspected bronchobiliary fistula: successful management via thoracotomy, lung wedge resection, and diaphragmatic/subdiaphragmatic cyst evacuation](https://doi.org/10.1186/s13019-026-04184-9): Journal of Cardiothoracic Surgery, 2026. Published journal article.
+- [Late-presenting left Bochdalek hernia with intrathoracic transverse colon causing progressive exertional dyspnea: a case report](https://doi.org/10.1186/s13019-026-04202-w): Journal of Cardiothoracic Surgery, 2026. Published journal article.
+- [Traumatic bilothorax following right thoracoabdominal gunshot injury: a case report of stepwise endoscopic and surgical management](https://doi.org/10.1186/s12893-026-03795-2): BMC Surgery, 2026. Published journal article.
+- [Cytokeratin-positive pleomorphic chest wall sarcoma mimicking MPNST: a case report](https://doi.org/10.2147/CMAR.S606289): Cancer Management and Research, 2026. Published journal article.
+- [Academic reading format preferences among Syrian medical students: a cross-institutional survey](https://doi.org/10.2147/AMEP.S604141): Advances in Medical Education and Practice, 2026. Published journal article.
+- [Digital Eye Strain and Perceived Academic Burden Among Syrian Medical Students: A Multicenter Cross-Sectional Study of Symptom Burden and Associated Factors](https://doi.org/10.2147/AMEP.S630940): Advances in Medical Education and Practice, 2026. Published journal article.
+- [Medication Access Barriers and Perceived Health Consequences in Post-War Syria: A Cross-Sectional Study in Homs](https://doi.org/10.1080/16549716.2026.2726661): Global Health Action, 2026. Published journal article.
+- [Emergency Care Competence and Resource Gaps Among Resident Physicians in Selected Syrian Governmental Hospitals: Implications for Health System Recovery](https://doi.org/10.2147/JMDH.S631468): Journal of Multidisciplinary Healthcare, 2026. Published journal article.
+- [Non-Radiographic Axial Spondyloarthritis Presenting with Anterior Chest Wall Pain without Inflammatory Back Pain in an HLA-B27-Negative Young Man: A Case Report Highlighting Diagnostic Challenges](https://doi.org/10.2147/IMCRJ.S639166): International Medical Case Reports Journal, 2026. Published journal article.
+- [Patient Preferences Regarding Undergraduate Medical Student Participation in Clinical Care: A Multicenter Cross-Sectional Study in Syria](https://doi.org/10.2147/PPA.S644198): Patient Preference and Adherence, 2026. Published journal article.
+- [Preferences for physician sex among adults attending Syrian public teaching hospitals: A multicenter cross-sectional study](https://doi.org/10.1371/journal.pone.0359066): PLOS ONE, 2026. Published journal article.
+- [Knowledge gaps, primary care provider counselling, and barriers to diabetic retinopathy screening among adults with diabetes in Syria: a multicenter cross-sectional study](https://doi.org/10.2147/DMSO.S624626): Diabetes, Metabolic Syndrome and Obesity, 2026. Published journal article.
+- [Career regret, academic-related factors, and health-related quality of life among Syrian medical students: a multicentre cross-sectional study](https://doi.org/10.1136/bmjopen-2026-118578): BMJ Open, 2026. Published journal article.
+- [Jejunal B-Cell Non-Hodgkin Lymphoma Presenting With a Long Stenosing Lesion in an Adolescent: A Case Report](https://doi.org/10.2147/CMAR.S657567): Cancer Management and Research, 2026. Published journal article.
+- [Prevalence, Knowledge, Attitudes, and Practices Regarding Cognitive Enhancer Use in a Convenience Sample of University Students in Syria: A Cross-Sectional Study](https://doi.org/10.1080/07853890.2026.2751291): Annals of Medicine, 2026. Published journal article.
+- [Synchronous bilateral breast cancer with heterogeneous histology: invasive ductal and lobular carcinoma: a case report](https://doi.org/10.1159/000548545): Case Reports in Oncology, 2025. Published journal article.
+- [Complete resection of an incidentally discovered posterior mediastinal ganglioneuroma in an asymptomatic child: a case report](https://doi.org/10.1093/jscr/rjaf685): Journal of Surgical Case Reports, 2025. Published journal article.
+- [Workplace violence in a conflict zone: a study from Syria's healthcare frontline](https://doi.org/10.1186/s12889-025-26102-9): BMC Public Health, 2025. Published journal article.
+- [Herbal Remedies for Gastrointestinal Symptoms Among Adults in Syria: Use Patterns, Safety Beliefs, and Healthcare-Seeking Behavior](https://ahmadbishrnasra.github.io/research/#work-herbal-remedies): Patient Preference and Adherence, 2026. Accepted journal article.
+- [Determinants of skin cancer prevention and early detection behaviors in Syria: A cross-sectional survey](https://doi.org/10.1200/JCO.2026.44.16_suppl.e22557): Journal of Clinical Oncology, 2026. Published conference abstract.
+- [Fasting During Ramadan in Breast Cancer: Practices and Outcomes](https://doi.org/10.1158/1557-3265.SABCS25-PS1-13-09): Clinical Cancer Research, 2026. Published conference abstract.
+- [Unmet Needs in a Preventable Condition: Iron-Deficiency Symptoms, Knowledge, and Screening Gaps Among Syrian Adolescent Girls](https://doi.org/10.1055/s-0046-1829691): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Multilevel Determinants of Surgical Outcomes in Syria: A National Multicenter Prospective Cohort Study](https://doi.org/10.1055/s-0046-1829675): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Where Physician Gender Matters Most: Context-Specific Patient Preferences in Syrian Public Hospitals](https://doi.org/10.1055/s-0046-1829725): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Beyond Awareness: Substantial Hepatitis B-related Stigma Among Syrian Medical and Dental Students](https://doi.org/10.1055/s-0046-1829676): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Influencers as Health Guides: Social Media Health Information Among University Students in Post-Conflict Syria: A Cross-Sectional Survey](https://doi.org/10.1055/s-0046-1829730): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Patient Satisfaction, Access Burdens, and Service Gaps in Conflict-Affected Syrian Hospitals: A Cross-Sectional Study](https://doi.org/10.1055/s-0046-1829724): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Bridging the Critical Gap: Knowledge, Attitudes, and Practices Regarding Pharmacovigilance (PV) and Adverse Drug Reactions (ADRs) Reporting Among Health Care Students at Syrian Universities](https://doi.org/10.1055/s-0046-1829697): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Faculty Development Needs in Post-Conflict Syrian Health Professions Education: A Cross-Sectional Study](https://doi.org/10.1055/s-0046-1829740): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Digital Health Data Security Practices Among Health Care Workers in a Conflict-Affected, Low-Resource Setting: A Cross-Sectional Study in Syria](https://doi.org/10.1055/s-0046-1829748): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Hidden Risk, Limited Treatment: Obstructive Sleep Apnea Screening and Patient Burden Among Syrian Adults](https://doi.org/10.1055/s-0046-1829755): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Gaps in undergraduate oncology training and confidence among recent Syrian medical graduates](https://ahmadbishrnasra.github.io/research/#work-esmo-4562): ESMO Congress, 2026. Conference poster.
+- [Family History of Cancer, Perceived Cancer Risk, and Readiness for Preventive Behavior Change Among Adults in Syria](https://ahmadbishrnasra.github.io/research/#work-esmo-5376): ESMO Congress, 2026. Conference poster.
+- [Beyond Anticancer Treatment: Practical Unmet Needs, School Disruption, and Family Strain Among Syrian Children With Cancer](https://ahmadbishrnasra.github.io/research/#work-esmo-8677): ESMO Congress, 2026. Conference poster.
+- [Missed prompt evaluation of gastrointestinal alarm symptoms: prevalence, recognition gaps, and barriers](https://ahmadbishrnasra.github.io/research/#work-esmo-8540): ESMO Congress, 2026. Conference poster.
+- [Future Physicians and Tuberculosis in Syria: Knowledge, Stigma, and Views on Traditional Healers](https://doi.org/10.1055/s-0046-1829744): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Actionable Gaps in Thyroid Cancer Awareness in Syria: Low Knowledge and Self-Examination Despite High Willingness for Early Detection](https://doi.org/10.1055/s-0046-1829711): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Career Regret and Health-Related Quality of Life Among Syrian Medical Students: A Nationwide Cross-Sectional Study](https://doi.org/10.1055/s-0046-1829701): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [AI in Syria’s Health Care Recovery: A Cross-Sectional Study of Public Readiness for Clinical AI](https://doi.org/10.1055/s-0046-1829732): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Determinants of Food Safety Knowledge, Attitudes, and Practices Among Syrian Parents: A Cross-Sectional Analysis](https://doi.org/10.1055/s-0046-1829738): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Knowledge Gaps, Primary Care Counselling, and Barriers to Diabetic Retinopathy Screening Among Adults with Diabetes in Syria: A Multicenter Cross-Sectional Study](https://doi.org/10.1055/s-0046-1829674): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Preparedness for Emergency Duties Among Novice First-Year Residents at Damascus University Hospitals: A Cross-Sectional Study](https://doi.org/10.1055/s-0046-1829726): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Digital Eye Strain and Academic Burden Among Syrian Medical Students: A Multicenter Study of Symptom Burden and Modifiable Factors](https://doi.org/10.1055/s-0046-1829719): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Knowledge, Attitudes, and Practices (KAP) Regarding Landmines and Explosive Remnants of War (ERW) Safety in Syria: A Cross-Sectional Study](https://doi.org/10.1055/s-0046-1829706): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Persistent Patient-Reported Symptoms After Rhinoplasty in Syria: Complication Burden and Satisfaction Outcomes](https://doi.org/10.1055/s-0046-1829677): Avicenna Journal of Medicine, 2026. Published conference abstract.
+- [Gender-Based Bias in Syrian Medical and Dental Schools: Educational Consequences and Institutional Gaps](https://doi.org/10.1055/s-0046-1829682): Avicenna Journal of Medicine, 2026. Published conference abstract.
